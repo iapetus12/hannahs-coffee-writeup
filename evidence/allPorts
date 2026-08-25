@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Tue Aug 25 21:50:07 2026 as: nmap -p- --open --min-rate 5000 -n -Pn -oG allPorts 172.17.0.2
+Host: 172.17.0.2 ()	Status: Up
+Host: 172.17.0.2 ()	Ports: 21/open/tcp//ftp///, 80/open/tcp//http///	Ignored State: closed (65533)
+# Nmap done at Tue Aug 25 21:50:09 2026 -- 1 IP address (1 host up) scanned in 1.85 seconds
